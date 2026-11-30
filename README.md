@@ -1,4 +1,4 @@
-_Last update: 2026/11/13_
+_Last update: 2026/11/30_
 
 # VIOS efix
 
@@ -29,6 +29,7 @@ List of efix to install on VIOS by version.
 | [perl advisory 15](https://aix.software.ibm.com/aix/efixes/security/perl_advisory15.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix15.tar) | Installs with updateios |
 | [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 | [openssh advisory 23](https://aix.software.ibm.com/aix/efixes/security/openssh_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/openssh_fix23.tar) |  |
+| [aix_vios advisory 2](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.tar) |  |
 
 ## 4.1.2.10
 

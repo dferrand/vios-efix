@@ -4,6 +4,14 @@ _Last update: 2026/12/02_
 
 List of efix to install on VIOS by version.
 
+## 4.1.3.0
+
+| Release | EOS | Next SP |
+| ------- | --- | ------- |
+| 2026.12.04 | 2029.12.31 | 2027.07.16 |
+
+_No interim fix or update to install._
+
 ## 4.1.2.20
 
 | Release | EOS | Next SP |

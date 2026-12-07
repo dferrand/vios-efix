@@ -1,8 +1,18 @@
-_Last update: 2026/12/02_
+_Last update: 2026/12/07_
 
 # VIOS efix
 
 List of efix to install on VIOS by version.
+
+## 4.1.3.0
+
+| Release | EOS | Next SP |
+| ------- | --- | ------- |
+| 2026.12.04 | 2029.12.31 | 2027.07.16 |
+
+| efix | download | note |
+| ---- | -------- | ---- |
+| [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 
 ## 4.1.2.20
 

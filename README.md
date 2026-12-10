@@ -1,4 +1,4 @@
-_Last update: 2026/12/08_
+_Last update: 2026/12/10_
 
 # VIOS efix
 
@@ -14,6 +14,7 @@ List of efix to install on VIOS by version.
 | ---- | -------- | ---- |
 | [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
+| [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 
 ## 4.1.2.20
 
@@ -43,6 +44,7 @@ List of efix to install on VIOS by version.
 | [aix_vios advisory 2](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.tar) |  |
 | [perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar) | Installs with updateios |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
+| [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 
 ## 4.1.2.10
 
@@ -75,6 +77,7 @@ List of efix to install on VIOS by version.
 | [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 | [perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar) | Installs with updateios |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
+| [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 
 ## 4.1.2.0
 
@@ -123,3 +126,4 @@ List of efix to install on VIOS by version.
 | [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 | [perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar) | Installs with updateios |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
+| [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |

@@ -6,8 +6,6 @@ List of efix to install on VIOS by version.
 
 ## 4.1.3.0
 
-⚠️ [OpenSSL advisory 51](https://aix.software.ibm.com/aix/efixes/security/openssl_advisory51.asc) does not currently cover OpenSSL 3.5.9 shipped with this VIOS level. The upstream CVEs may still apply; IBM remediation status is not confirmed. Do not install the OpenSSL 3.0 iFix on this level.
-
 | Release | EOS | Next SP |
 | ------- | --- | ------- |
 | 2026.12.04 | 2029.12.31 | 2027.07.16 |

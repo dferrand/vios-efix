@@ -1,4 +1,4 @@
-_Last update: 2026/12/17_
+_Last update: 2026/12/18_
 
 # VIOS efix
 
@@ -15,6 +15,7 @@ List of efix to install on VIOS by version.
 | [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
+| [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios. Use perl.rte.5.42.0.1, added on 2026/12/18 |
 
 ## 4.1.2.20
 

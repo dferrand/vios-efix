@@ -16,7 +16,7 @@ List of efix to install on VIOS by version.
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios. Use perl.rte.5.42.0.1, added on 2026/12/18 |
-| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.14.10.1.tar.Z |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
 
 ## 4.1.2.20
 
@@ -49,7 +49,7 @@ List of efix to install on VIOS by version.
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
-| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
 
 ## 4.1.2.10
 
@@ -85,7 +85,7 @@ List of efix to install on VIOS by version.
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
-| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
 
 ## 4.1.2.0
 
@@ -137,4 +137,4 @@ List of efix to install on VIOS by version.
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
-| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |

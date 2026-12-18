@@ -12,10 +12,11 @@ List of efix to install on VIOS by version.
 
 | efix | download | note |
 | ---- | -------- | ---- |
-| [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
+| ~~[python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 24 |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios. Use perl.rte.5.42.0.1, added on 2026/12/18 |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.14.10.1.tar.Z |
 
 ## 4.1.2.20
 
@@ -41,13 +42,14 @@ List of efix to install on VIOS by version.
 | ~~[bind advisory 31](https://aix.software.ibm.com/aix/efixes/security/bind_advisory31.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/bind_fix31.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 32 |
 | [bind advisory 32](https://aix.software.ibm.com/aix/efixes/security/bind_advisory32.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/bind_fix32.tar) | Only applies if bind.rte is installed (not the case by default). Installs with updateios |
 | ~~[perl advisory 15](https://aix.software.ibm.com/aix/efixes/security/perl_advisory15.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix15.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 16 |
-| [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
+| ~~[python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 24 |
 | [openssh advisory 23](https://aix.software.ibm.com/aix/efixes/security/openssh_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/openssh_fix23.tar) |  |
 | [aix_vios advisory 2](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/aix_vios_advisory2.tar) |  |
 | ~~[perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 17 |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |
 
 ## 4.1.2.10
 
@@ -78,11 +80,12 @@ List of efix to install on VIOS by version.
 | ~~[bind advisory 31](https://aix.software.ibm.com/aix/efixes/security/bind_advisory31.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/bind_fix31.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 32 |
 | [bind advisory 32](https://aix.software.ibm.com/aix/efixes/security/bind_advisory32.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/bind_fix32.tar) | Only applies if bind.rte is installed (not the case by default). Installs with updateios |
 | ~~[perl advisory 15](https://aix.software.ibm.com/aix/efixes/security/perl_advisory15.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix15.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 16 |
-| [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
+| ~~[python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 24 |
 | ~~[perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 17 |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |
 
 ## 4.1.2.0
 
@@ -129,8 +132,9 @@ List of efix to install on VIOS by version.
 | [openssl advisory 51](https://aix.software.ibm.com/aix/efixes/security/openssl_advisory51.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/openssl_fix51.tar) | openssl advisory 48 must be installed first, advisory 51 does not supersede advisory 48! |
 | [bind advisory 32](https://aix.software.ibm.com/aix/efixes/security/bind_advisory32.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/bind_fix32.tar) | Only applies if bind.rte is installed (not the case by default). Installs with updateios |
 | ~~[perl advisory 15](https://aix.software.ibm.com/aix/efixes/security/perl_advisory15.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix15.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 16 |
-| [python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar) | Installs with updateios |
+| ~~[python advisory 23](https://aix.software.ibm.com/aix/efixes/security/python_advisory23.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix23.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 24 |
 | ~~[perl advisory 16](https://aix.software.ibm.com/aix/efixes/security/perl_advisory16.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix16.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 17 |
 | [rpm advisory 6](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory6.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix6.tar) | Installs with updateios |
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
+| [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios. Use python-3.11.18.1.tar.Z |

@@ -1,4 +1,4 @@
-_Last update: 2026/12/18_
+_Last update: 2026/12/22_
 
 # VIOS efix
 
@@ -17,6 +17,7 @@ List of efix to install on VIOS by version.
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios. Use perl.rte.5.42.0.1, added on 2026/12/18 |
 | [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
+| [rsyslog advisory 3](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory3.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix3.tar) | Only applies if rsyslog.base is installed (not the case by default). Installs with updateios |
 
 ## 4.1.2.20
 
@@ -31,7 +32,7 @@ List of efix to install on VIOS by version.
 | ~~[perl advisory 14](https://aix.software.ibm.com/aix/efixes/security/perl_advisory14.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix14.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 15 |
 | ~~[openssl advisory 49](https://aix.software.ibm.com/aix/efixes/security/openssl_advisory49.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/openssl_fix49.tar)~~ | ~~⚠️ Fix was updated on 2026/10/09, make sure to download and apply the new one~~ Superseded by advisory 50 |
 | [postgres advisory 2](https://aix.software.ibm.com/aix/efixes/security/postgres_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/postgres_fix2.tar) | Installs with updateios |
-| [rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar) | Only applies if rsyslog.base is installed (not the case by default) |
+| ~~[rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar)~~ | ~~Only applies if rsyslog.base is installed (not the case by default)~~ Superseded by advisory 3 |
 | ~~[rpm advisory 5](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory5.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix5.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 6 |
 | [java_oct2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_fix.tar) | Installs with updateios |
 | ~~[python advisory 22](https://aix.software.ibm.com/aix/efixes/security/python_advisory22.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix22.tar)~~ | ~~Installs with updateios. Use python-3.11.17.0.tar.Z on 4.1.0 to 4.1.2: python-3.14.8.0.tar.Z is built for 4.1.3, which is not released yet~~ Superseded by advisory 23 |
@@ -50,6 +51,7 @@ List of efix to install on VIOS by version.
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
 | [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
+| [rsyslog advisory 3](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory3.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix3.tar) | Only applies if rsyslog.base is installed (not the case by default). Installs with updateios |
 
 ## 4.1.2.10
 
@@ -69,7 +71,7 @@ List of efix to install on VIOS by version.
 | ~~[perl advisory 14](https://aix.software.ibm.com/aix/efixes/security/perl_advisory14.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix14.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 15 |
 | ~~[openssl advisory 49](https://aix.software.ibm.com/aix/efixes/security/openssl_advisory49.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/openssl_fix49.tar)~~ | ~~⚠️ Fix was updated on 2026/10/09, make sure to download and apply the new one. openssl advisory 48 must be installed first, advisory 49 does not supersed advisory 48!~~ Superseded by advisory 50 |
 | [postgres advisory 2](https://aix.software.ibm.com/aix/efixes/security/postgres_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/postgres_fix2.tar) | Installs with updateios |
-| [rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar) | Only applies if rsyslog.base is installed (not the case by default) |
+| ~~[rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar)~~ | ~~Only applies if rsyslog.base is installed (not the case by default)~~ Superseded by advisory 3 |
 | ~~[rpm advisory 5](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory5.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix5.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 6 |
 | [java_oct2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_fix.tar) | Installs with updateios |
 | ~~[python advisory 22](https://aix.software.ibm.com/aix/efixes/security/python_advisory22.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix22.tar)~~ | ~~Installs with updateios. Use python-3.11.17.0.tar.Z on 4.1.0 to 4.1.2: python-3.14.8.0.tar.Z is built for 4.1.3, which is not released yet~~ Superseded by advisory 23 |
@@ -86,6 +88,7 @@ List of efix to install on VIOS by version.
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
 | [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
+| [rsyslog advisory 3](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory3.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix3.tar) | Only applies if rsyslog.base is installed (not the case by default). Installs with updateios |
 
 ## 4.1.2.0
 
@@ -122,7 +125,7 @@ List of efix to install on VIOS by version.
 | ~~[perl advisory 14](https://aix.software.ibm.com/aix/efixes/security/perl_advisory14.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/perl_fix14.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 15 |
 | ~~[openssl advisory 49](https://aix.software.ibm.com/aix/efixes/security/openssl_advisory49.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/openssl_fix49.tar)~~ | ~~⚠️ Fix was updated on 2026/10/09, make sure to download and apply the new one. openssl advisory 48 must be installed first, advisory 49 does not supersed advisory 48!~~ Superseded by advisory 50 |
 | [postgres advisory 2](https://aix.software.ibm.com/aix/efixes/security/postgres_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/postgres_fix2.tar) | Installs with updateios |
-| [rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar) | Only applies if rsyslog.base is installed (not the case by default) |
+| ~~[rsyslog advisory 2](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory2.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix2.tar)~~ | ~~Only applies if rsyslog.base is installed (not the case by default)~~ Superseded by advisory 3 |
 | ~~[rpm advisory 5](https://aix.software.ibm.com/aix/efixes/security/rpm_advisory5.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/rpm_fix5.tar)~~ | ~~Installs with updateios~~ Superseded by advisory 6 |
 | [java_oct2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_oct2026_fix.tar) | Installs with updateios |
 | ~~[python advisory 22](https://aix.software.ibm.com/aix/efixes/security/python_advisory22.asc)~~ | ~~[download](https://aix.software.ibm.com/aix/efixes/security/python_fix22.tar)~~ | ~~Installs with updateios. Use python-3.11.17.0.tar.Z on 4.1.0 to 4.1.2: python-3.14.8.0.tar.Z is built for 4.1.3, which is not released yet~~ Superseded by advisory 23 |
@@ -138,3 +141,4 @@ List of efix to install on VIOS by version.
 | [java_dec2026 advisory](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_advisory.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/java_dec2026_fix.tar) | Installs with updateios |
 | [perl advisory 17](https://aix.software.ibm.com/aix/efixes/security/perl_advisory17.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/perl_fix17.tar) | Installs with updateios |
 | [python advisory 24](https://aix.software.ibm.com/aix/efixes/security/python_advisory24.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/python_fix24.tar) | Installs with updateios |
+| [rsyslog advisory 3](https://aix.software.ibm.com/aix/efixes/security/rsyslog_advisory3.asc) | [download](https://aix.software.ibm.com/aix/efixes/security/rsyslog_fix3.tar) | Only applies if rsyslog.base is installed (not the case by default). Installs with updateios |
